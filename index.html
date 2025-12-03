@@ -260,6 +260,67 @@
         .cta-button:hover {
             transform: scale(1.05);
         }
+
+        /* Pricing Table Styles */
+        .pricing-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .pricing-table td {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            vertical-align: middle;
+        }
+
+        .pricing-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .pt-name {
+            text-align: left;
+            font-weight: bold;
+            font-size: 1rem;
+            line-height: 1.3;
+        }
+
+        .pt-price {
+            text-align: right;
+            white-space: nowrap;
+            padding: 0 10px;
+        }
+
+        .pt-old {
+            display: block;
+            font-size: 0.8rem;
+            color: #999;
+            text-decoration: line-through;
+            margin-bottom: 2px;
+        }
+
+        .pt-new {
+            display: block;
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--navy);
+        }
+
+        .pt-badge {
+            text-align: right;
+            width: 1%;
+            /* Auto width */
+            white-space: nowrap;
+        }
+
+        .discount-badge {
+            background: var(--mint);
+            color: var(--navy);
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            display: inline-block;
+        }
     </style>
 </head>
 
@@ -338,71 +399,75 @@
             <h3 style="color: var(--mint); margin: 40px 0 20px;">Individual & Friends</h3>
 
             <!-- Couple Image (R2) -->
-            <img src="images/suit_today_hero.png" alt="Couple Image" style="border-radius: 10px; margin-bottom: 20px;">
+            <img src="images/suit_today_couple.png" alt="Couple Image"
+                style="border-radius: 10px; margin-bottom: 20px;">
 
             <div class="pricing-card">
-                <div class="price-row">
-                    <div class="price-name">R0. 응원 리워드</div>
-                    <div>
-                        <span class="new-price">5,000원</span>
-                    </div>
-                </div>
-                <div class="price-row">
-                    <div class="price-name">R1. 평일 체험 1회</div>
-                    <div>
-                        <span class="old-price">45,000원</span>
-                        <span class="new-price">29,000원</span>
-                        <span class="discount-badge">36% OFF</span>
-                    </div>
-                </div>
-                <div class="price-row">
-                    <div class="price-name">R2. 슈퍼 얼리버드 1회</div>
-                    <div>
-                        <span class="old-price">45,000원</span>
-                        <span class="new-price">32,000원</span>
-                        <span class="discount-badge">29% OFF</span>
-                    </div>
-                </div>
-                <div class="price-row">
-                    <div class="price-name">R3. 얼리버드 1회</div>
-                    <div>
-                        <span class="old-price">45,000원</span>
-                        <span class="new-price">36,000원</span>
-                        <span class="discount-badge">20% OFF</span>
-                    </div>
-                </div>
-                <div class="price-row">
-                    <div class="price-name">R4. 일반 1회</div>
-                    <div>
-                        <span class="old-price">45,000원</span>
-                        <span class="new-price">39,000원</span>
-                        <span class="discount-badge">13% OFF</span>
-                    </div>
-                </div>
-                <div class="price-row">
-                    <div class="price-name">R5. 2회권 패키지</div>
-                    <div>
-                        <span class="old-price">85,000원</span>
-                        <span class="new-price">69,000원</span>
-                        <span class="discount-badge">19% OFF</span>
-                    </div>
-                </div>
-                <div class="price-row">
-                    <div class="price-name">R6. 커플/친구 2인 패키지</div>
-                    <div>
-                        <span class="old-price">90,000원</span>
-                        <span class="new-price">72,000원</span>
-                        <span class="discount-badge">20% OFF</span>
-                    </div>
-                </div>
-                <div class="price-row">
-                    <div class="price-name">R7. 3회권 + 스타일링</div>
-                    <div>
-                        <span class="old-price">120,000원</span>
-                        <span class="new-price">109,000원</span>
-                        <span class="discount-badge">10% OFF</span>
-                    </div>
-                </div>
+                <table class="pricing-table">
+                    <tr>
+                        <td class="pt-name">R0. 응원 리워드</td>
+                        <td class="pt-price">
+                            <span class="pt-new">5,000원</span>
+                        </td>
+                        <td class="pt-badge"></td>
+                    </tr>
+                    <tr>
+                        <td class="pt-name">R1. 평일 체험 1회</td>
+                        <td class="pt-price">
+                            <span class="pt-old">45,000원</span>
+                            <span class="pt-new">29,000원</span>
+                        </td>
+                        <td class="pt-badge"><span class="discount-badge">36% OFF</span></td>
+                    </tr>
+                    <tr>
+                        <td class="pt-name">R2. 슈퍼 얼리버드 1회</td>
+                        <td class="pt-price">
+                            <span class="pt-old">45,000원</span>
+                            <span class="pt-new">32,000원</span>
+                        </td>
+                        <td class="pt-badge"><span class="discount-badge">29% OFF</span></td>
+                    </tr>
+                    <tr>
+                        <td class="pt-name">R3. 얼리버드 1회</td>
+                        <td class="pt-price">
+                            <span class="pt-old">45,000원</span>
+                            <span class="pt-new">36,000원</span>
+                        </td>
+                        <td class="pt-badge"><span class="discount-badge">20% OFF</span></td>
+                    </tr>
+                    <tr>
+                        <td class="pt-name">R4. 일반 1회</td>
+                        <td class="pt-price">
+                            <span class="pt-old">45,000원</span>
+                            <span class="pt-new">39,000원</span>
+                        </td>
+                        <td class="pt-badge"><span class="discount-badge">13% OFF</span></td>
+                    </tr>
+                    <tr>
+                        <td class="pt-name">R5. 2회권 패키지</td>
+                        <td class="pt-price">
+                            <span class="pt-old">85,000원</span>
+                            <span class="pt-new">69,000원</span>
+                        </td>
+                        <td class="pt-badge"><span class="discount-badge">19% OFF</span></td>
+                    </tr>
+                    <tr>
+                        <td class="pt-name">R6. 커플/친구 2인 패키지</td>
+                        <td class="pt-price">
+                            <span class="pt-old">90,000원</span>
+                            <span class="pt-new">72,000원</span>
+                        </td>
+                        <td class="pt-badge"><span class="discount-badge">20% OFF</span></td>
+                    </tr>
+                    <tr>
+                        <td class="pt-name">R7. 3회권 + 스타일링</td>
+                        <td class="pt-price">
+                            <span class="pt-old">120,000원</span>
+                            <span class="pt-new">109,000원</span>
+                        </td>
+                        <td class="pt-badge"><span class="discount-badge">10% OFF</span></td>
+                    </tr>
+                </table>
             </div>
 
             <!-- Category 2: Group Packages -->
@@ -412,14 +477,16 @@
             <img src="images/suit_today_group.png" alt="Group Image" style="border-radius: 10px; margin-bottom: 20px;">
 
             <div class="pricing-card">
-                <div class="price-row">
-                    <div class="price-name">R8. 학과/동아리 단체 (10인)</div>
-                    <div>
-                        <span class="old-price">450,000원</span>
-                        <span class="new-price">390,000원</span>
-                        <span class="discount-badge">13% OFF</span>
-                    </div>
-                </div>
+                <table class="pricing-table">
+                    <tr>
+                        <td class="pt-name">R8. 학과/동아리 단체 (10인)</td>
+                        <td class="pt-price">
+                            <span class="pt-old">450,000원</span>
+                            <span class="pt-new">390,000원</span>
+                        </td>
+                        <td class="pt-badge"><span class="discount-badge">13% OFF</span></td>
+                    </tr>
+                </table>
             </div>
 
             <!-- Category 3: VIP Campus Pass -->
@@ -430,14 +497,16 @@
                 style="border-radius: 10px; margin-bottom: 20px; border: 1px solid #ffd700;">
 
             <div class="pricing-card" style="border: 2px solid #ffd700;">
-                <div class="price-row">
-                    <div class="price-name">R9. VIP 캠퍼스 패스 (1학기)</div>
-                    <div>
-                        <span class="old-price">180,000원</span>
-                        <span class="new-price">159,000원</span>
-                        <span class="discount-badge">VIP Special</span>
-                    </div>
-                </div>
+                <table class="pricing-table">
+                    <tr>
+                        <td class="pt-name">R9. VIP 캠퍼스 패스 (1학기)</td>
+                        <td class="pt-price">
+                            <span class="pt-old">180,000원</span>
+                            <span class="pt-new">159,000원</span>
+                        </td>
+                        <td class="pt-badge"><span class="discount-badge">VIP Special</span></td>
+                    </tr>
+                </table>
             </div>
         </section>
 
